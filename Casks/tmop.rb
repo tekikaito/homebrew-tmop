@@ -1,6 +1,6 @@
 cask "tmop" do
-  version "0.24.0"
-  sha256 "164843e8724770f8e365f1f81825da9b30a93b19022fd0220011e6563bea23fd"
+  version "0.25.0"
+  sha256 "b19add145d7cc99c87a2844a2cdb873d71b748b49a63631ddba68392213a7223"
 
   url "https://github.com/tekikaito/tmop/releases/download/v#{version}/TMOP-v#{version}-macos-universal.zip"
   name "TMOP"
@@ -12,13 +12,15 @@ cask "tmop" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :big_sur"
+  depends_on :macos
 
   app "TMOP.app"
 
   # TMOP is not notarized; like the install command, start it without the "could not verify" prompt.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/TMOP.app"], must_succeed: false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/TMOP.app"],
+        must_succeed: false
   end
 
   zap trash: "~/Library/Application Support/TMOP"
