@@ -1,6 +1,6 @@
 cask "tmop" do
-  version "0.28.0"
-  sha256 "dea99aaadba86a0692bd2c56fb1c5d7a1d8868afc7f3a0b23d77bc2036805357"
+  version "0.28.1"
+  sha256 "b13589aa77521c4148aea2eac41b9054182699017dac461d1232ba85df682f04"
 
   url "https://github.com/tekikaito/tmop/releases/download/v#{version}/TMOP-v#{version}-macos-universal.zip"
   name "TMOP"
