@@ -1,11 +1,11 @@
 cask "tmop" do
-  version "0.29.0"
-  sha256 "1ef2c204b13fa0dcbd7043252e1d1b6728ab31f0f8fddbaf4b4c3c34ac5ba306"
+  version "0.29.1"
+  sha256 "776f8867509339296a0f1afac741b1fe978c92ed6b1231959ba0dc579dab6c8f"
 
   url "https://github.com/tekikaito/tmop/releases/download/v#{version}/TMOP-v#{version}-macos-universal.zip"
   name "TMOP"
   desc "Task Manager OverPowered: skinnable system monitor"
-  homepage "https://tekikaito.github.io/tmop/"
+  homepage "https://tmop.dev/"
 
   livecheck do
     url :url
